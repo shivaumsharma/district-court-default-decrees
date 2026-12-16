@@ -1,0 +1,3633 @@
+{
+ "note": "DEV ONLY; defined after development results were seen; exploratory. Tag rule v1 (primary), fact-free filter on, registered weights.",
+ "n_all": 5661,
+ "n_contested": 3563,
+ "n_ex_parte_rows": 2098,
+ "weighted_default_share": 0.6663021714850008,
+ "systems": {
+  "always_claimant": {
+   "label": "Always claimant",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000036,
+    "accuracy": 0.9199237599269399,
+    "balanced_accuracy": 0.5,
+    "mcc": 0.0,
+    "claimant_recall": 1.0,
+    "respondent_recall": 0.0,
+    "claimant_share_answered": 1.0,
+    "base_rate": 0.9199237599269399
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.7600336794835812,
+    "balanced_accuracy": 0.5,
+    "mcc": 0.0,
+    "claimant_recall": 1.0,
+    "respondent_recall": 0.0,
+    "claimant_share_answered": 1.0,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0,
+    "accuracy": 1.0,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 1.0,
+    "respondent_recall": null,
+    "claimant_share_answered": 1.0,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 1.0,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 1.0,
+     "respondent_recall": null,
+     "claimant_share_answered": 1.0,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.0,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.0,
+     "claimant_share_answered": 1.0,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0,
+     "accuracy": 1.0,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 1.0,
+     "respondent_recall": null,
+     "claimant_share_answered": 1.0,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.9199237599269385,
+    "50% default / 50% candidate contested": 0.8800168397417907,
+    "contested only (0% default)": 0.7600336794835812,
+    "default only (100% default)": 1.0
+   }
+  },
+  "ending_aware_rule": {
+   "label": "Ending-aware rule",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000036,
+    "accuracy": 0.9199237599269399,
+    "balanced_accuracy": 0.5,
+    "mcc": 0.0,
+    "claimant_recall": 1.0,
+    "respondent_recall": 0.0,
+    "claimant_share_answered": 1.0,
+    "base_rate": 0.9199237599269399
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.7600336794835812,
+    "balanced_accuracy": 0.5,
+    "mcc": 0.0,
+    "claimant_recall": 1.0,
+    "respondent_recall": 0.0,
+    "claimant_share_answered": 1.0,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     0.0,
+     0.0
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0,
+    "accuracy": 1.0,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 1.0,
+    "respondent_recall": null,
+    "claimant_share_answered": 1.0,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 1.0,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 1.0,
+     "respondent_recall": null,
+     "claimant_share_answered": 1.0,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.0,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.0,
+     "claimant_share_answered": 1.0,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0,
+     "accuracy": 1.0,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 1.0,
+     "respondent_recall": null,
+     "claimant_share_answered": 1.0,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.9199237599269385,
+    "50% default / 50% candidate contested": 0.8800168397417907,
+    "contested only (0% default)": 0.7600336794835812,
+    "default only (100% default)": 1.0
+   }
+  },
+  "case_type_lr": {
+   "label": "Case-type-only LR (supervised)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000258,
+    "accuracy": 0.6873578207724281,
+    "balanced_accuracy": 0.6971328625534682,
+    "mcc": 0.22494013389229625,
+    "claimant_recall": 0.685493795282375,
+    "respondent_recall": 0.7087719298245614,
+    "claimant_share_answered": 0.6539224784261165,
+    "base_rate": 0.9199237599269381
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.7538591074936851,
+    "balanced_accuracy": 0.738433232268263,
+    "mcc": 0.4280178145278907,
+    "claimant_recall": 0.7680945347119645,
+    "respondent_recall": 0.7087719298245614,
+    "claimant_share_answered": 0.6536626438394612,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     0.37215602865995767,
+     0.48692537616777376
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000302,
+    "accuracy": 0.6540526089300529,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.6540526089300529,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.654052608930033,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.7680945347119645,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.7680945347119645,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.7680945347119645,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.7087719298245614,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.7087719298245614,
+     "claimant_share_answered": 0.2912280701754386,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000302,
+     "accuracy": 0.6540526089300529,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.6540526089300529,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.654052608930033,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.6873578207724216,
+    "50% default / 50% candidate contested": 0.703955858211869,
+    "contested only (0% default)": 0.7538591074936851,
+    "default only (100% default)": 0.6540526089300529
+   }
+  },
+  "tfidf_lr": {
+   "label": "TF-IDF + LR, description (supervised)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000038,
+    "accuracy": 0.9195381764411144,
+    "balanced_accuracy": 0.5179427161174486,
+    "mcc": 0.11891317271631345,
+    "claimant_recall": 0.996119350363552,
+    "respondent_recall": 0.03976608187134503,
+    "claimant_share_answered": 0.9932457798767846,
+    "base_rate": 0.9199237599269398
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.7662082514734774,
+    "balanced_accuracy": 0.5176673836240034,
+    "mcc": 0.13367325465426766,
+    "claimant_recall": 0.9955686853766618,
+    "respondent_recall": 0.03976608187134503,
+    "claimant_share_answered": 0.9870895312938535,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     0.08493348192250764,
+     0.18413544834510057
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000002,
+    "accuracy": 0.9963289557567975,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.9963289557567975,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.9963289557567973,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.9955686853766618,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.9955686853766618,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.9955686853766618,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.03976608187134503,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.03976608187134503,
+     "claimant_share_answered": 0.960233918128655,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000002,
+     "accuracy": 0.9963289557567975,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.9963289557567975,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.9963289557567973,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.919538176441113,
+    "50% default / 50% candidate contested": 0.8812686036151375,
+    "contested only (0% default)": 0.7662082514734774,
+    "default only (100% default)": 0.9963289557567975
+   }
+  },
+  "inlegalbert_description": {
+   "label": "InLegalBERT fine-tuned, description (supervised)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000084,
+    "accuracy": 0.8857292386308987,
+    "balanced_accuracy": 0.7574360628851994,
+    "mcc": 0.41412549632349505,
+    "claimant_recall": 0.9101937631972994,
+    "respondent_recall": 0.6046783625730994,
+    "claimant_share_answered": 0.8689647392471755,
+    "base_rate": 0.9199237599269394
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.7808026943586865,
+    "balanced_accuracy": 0.7205444988640977,
+    "mcc": 0.42458134836038774,
+    "claimant_recall": 0.8364106351550961,
+    "respondent_recall": 0.6046783625730994,
+    "claimant_share_answered": 0.730564131349986,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     0.3912312325849243,
+     0.4608955679139443
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000056,
+    "accuracy": 0.9382786095854937,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.9382786095854937,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.9382786095854885,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.8364106351550961,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.8364106351550961,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.8364106351550961,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.6046783625730994,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.6046783625730994,
+     "claimant_share_answered": 0.3953216374269006,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000056,
+     "accuracy": 0.9382786095854937,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.9382786095854937,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.9382786095854885,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.8857292386308973,
+    "50% default / 50% candidate contested": 0.8595406519720902,
+    "contested only (0% default)": 0.7808026943586865,
+    "default only (100% default)": 0.9382786095854937
+   }
+  },
+  "inlegalbert_extract": {
+   "label": "InLegalBERT fine-tuned, v2 extract (supervised)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000113,
+    "accuracy": 0.826392276454654,
+    "balanced_accuracy": 0.689414352665922,
+    "mcc": 0.26890242076693266,
+    "claimant_recall": 0.8525129158581598,
+    "respondent_recall": 0.5263157894736842,
+    "claimant_share_answered": 0.8221777375034327,
+    "base_rate": 0.9199237599269392
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.6806062307044626,
+    "balanced_accuracy": 0.6278181606157195,
+    "mcc": 0.23181903608383125,
+    "claimant_recall": 0.7293205317577548,
+    "respondent_recall": 0.5263157894736842,
+    "claimant_share_answered": 0.6679764243614931,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     0.17498092550486596,
+     0.28208334405672336
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000095,
+    "accuracy": 0.8994049259349948,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.8994049259349948,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.8994049259349862,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.7293205317577548,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.7293205317577548,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.7293205317577548,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.5263157894736842,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.5263157894736842,
+     "claimant_share_answered": 0.47368421052631576,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000095,
+     "accuracy": 0.8994049259349948,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.8994049259349948,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.8994049259349862,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.8263922764546527,
+    "50% default / 50% candidate contested": 0.7900055783197286,
+    "contested only (0% default)": 0.6806062307044626,
+    "default only (100% default)": 0.8994049259349948
+   }
+  },
+  "procedure_only": {
+   "label": "Procedure-only LR (supervised; H3)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 0.9995767198046911,
+    "accuracy": 0.6680021760132948,
+    "balanced_accuracy": 0.6727314558604479,
+    "mcc": 0.19527188320113686,
+    "claimant_recall": 0.6671003386214807,
+    "respondent_recall": 0.6783625730994152,
+    "claimant_share_answered": 0.6397077431846561,
+    "base_rate": 0.9199237599269381
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 0.9997193376368229,
+    "accuracy": 0.24052764524277295,
+    "balanced_accuracy": 0.3903260428274033,
+    "mcc": -0.25889041998990037,
+    "claimant_recall": 0.10228951255539143,
+    "respondent_recall": 0.6783625730994152,
+    "claimant_share_answered": 0.15496911847276812,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.3557731165303575,
+     -0.17920778281658636
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 0.9995052938617124,
+    "accuracy": 0.8820902110945348,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.8820902110945348,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.8825268025209453,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 0.9996307237813885,
+     "accuracy": 0.10228951255539143,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.10228951255539143,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.1023272995936461,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.6783625730994152,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.6783625730994152,
+     "claimant_share_answered": 0.3216374269005848,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 0.9995052938617124,
+     "accuracy": 0.8820902110945348,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.8820902110945348,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.8825268025209453,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.6680021760132956,
+    "50% default / 50% candidate contested": 0.5613089281686539,
+    "contested only (0% default)": 0.24052764524277293,
+    "default only (100% default)": 0.8820902110945348
+   }
+  },
+  "retrieval_top1": {
+   "label": "Retrieval-only top-1 (H4)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 0.9999063435788937,
+    "accuracy": 0.5920484574576772,
+    "balanced_accuracy": 0.4040113274552832,
+    "mcc": -0.10877111495408963,
+    "claimant_recall": 0.6279056958462389,
+    "respondent_recall": 0.18011695906432748,
+    "claimant_share_answered": 0.6433387726272163,
+    "base_rate": 0.9199237599269375
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 0.9997193376368229,
+    "accuracy": 0.4325007016559079,
+    "balanced_accuracy": 0.34615153713925384,
+    "mcc": -0.2667898403633947,
+    "claimant_recall": 0.5121861152141802,
+    "respondent_recall": 0.18011695906432748,
+    "claimant_share_answered": 0.5861875350926445,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.3083801752465994,
+     -0.22686045437204658
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.000000000000028,
+    "accuracy": 0.6719532543110726,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.6719532543110726,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.6719532543110539,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 0.9996307237813885,
+     "accuracy": 0.5121861152141802,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.5121861152141802,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.5123753232360547,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.18011695906432748,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.18011695906432748,
+     "claimant_share_answered": 0.8198830409356725,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.000000000000028,
+     "accuracy": 0.6719532543110726,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.6719532543110726,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.6719532543110539,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.5920484574576724,
+    "50% default / 50% candidate contested": 0.5522269779834903,
+    "contested only (0% default)": 0.4325007016559079,
+    "default only (100% default)": 0.6719532543110726
+   }
+  },
+  "metadata_length": {
+   "label": "Metadata + length LR (supervised; H5)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000218,
+    "accuracy": 0.7217810042206781,
+    "balanced_accuracy": 0.6944870299292059,
+    "mcc": 0.22947845443402695,
+    "claimant_recall": 0.7269857557648446,
+    "respondent_recall": 0.6619883040935672,
+    "claimant_share_answered": 0.6958381755654154,
+    "base_rate": 0.9199237599269383
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.7516138085882683,
+    "balanced_accuracy": 0.7209498389005502,
+    "mcc": 0.4025612131608989,
+    "claimant_recall": 0.7799113737075333,
+    "respondent_recall": 0.6619883040935672,
+    "claimant_share_answered": 0.6738703339882122,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     0.34784126842505725,
+     0.4605826654196198
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000238,
+    "accuracy": 0.7068401223475249,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.7068401223475249,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.7068401223475083,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.7799113737075333,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.7799113737075333,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.7799113737075333,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.6619883040935672,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.6619883040935672,
+     "claimant_share_answered": 0.33801169590643276,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000238,
+     "accuracy": 0.7068401223475249,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.7068401223475249,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.7068401223475083,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.7217810042206726,
+    "50% default / 50% candidate contested": 0.7292269654678967,
+    "contested only (0% default)": 0.7516138085882683,
+    "default only (100% default)": 0.7068401223475249
+   }
+  },
+  "d_zs": {
+   "label": "Sarvam zero-shot (description)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000173,
+    "accuracy": 0.7558508688201863,
+    "balanced_accuracy": 0.7194114857423346,
+    "mcc": 0.26754527378280907,
+    "claimant_recall": 0.7627995796718037,
+    "respondent_recall": 0.6760233918128655,
+    "claimant_share_answered": 0.7276602860576111,
+    "base_rate": 0.9199237599269388
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.40387314061184393,
+    "balanced_accuracy": 0.4969851080186927,
+    "mcc": -0.00552309021639208,
+    "claimant_recall": 0.3179468242245199,
+    "respondent_recall": 0.6760233918128655,
+    "claimant_share_answered": 0.3193937692955375,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.06571593495300175,
+     0.044806368222128606
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000062,
+    "accuracy": 0.9321285527529724,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.9321285527529724,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.9321285527529666,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.3179468242245199,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.3179468242245199,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.3179468242245199,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.6760233918128655,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.6760233918128655,
+     "claimant_share_answered": 0.32397660818713453,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000062,
+     "accuracy": 0.9321285527529724,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.9321285527529724,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.9321285527529666,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.7558508688201859,
+    "50% default / 50% candidate contested": 0.6680008466824081,
+    "contested only (0% default)": 0.403873140611844,
+    "default only (100% default)": 0.9321285527529724
+   }
+  },
+  "x_zs": {
+   "label": "Sarvam zero-shot (v2 extract)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000129,
+    "accuracy": 0.7940578653388364,
+    "balanced_accuracy": 0.6835854459885371,
+    "mcc": 0.24286955516059916,
+    "claimant_recall": 0.8151241083513431,
+    "respondent_recall": 0.552046783625731,
+    "claimant_share_answered": 0.7857224438575376,
+    "base_rate": 0.9199237599269391
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.4925624473758069,
+    "balanced_accuracy": 0.5129140860521565,
+    "mcc": 0.022107004264899054,
+    "claimant_recall": 0.473781388478582,
+    "respondent_recall": 0.552046783625731,
+    "claimant_share_answered": 0.4675834970530452,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.046660909401414895,
+     0.08019345866695755
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000053,
+    "accuracy": 0.9450529702433467,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.9450529702433467,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.9450529702433417,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.473781388478582,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.473781388478582,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.473781388478582,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.552046783625731,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.552046783625731,
+     "claimant_share_answered": 0.447953216374269,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000053,
+     "accuracy": 0.9450529702433467,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.9450529702433467,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.9450529702433417,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.7940578653388355,
+    "50% default / 50% candidate contested": 0.7188077088095768,
+    "contested only (0% default)": 0.4925624473758069,
+    "default only (100% default)": 0.9450529702433467
+   }
+  },
+  "x_zsr": {
+   "label": "Sarvam zero-shot + retrieval (v2 extract)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000147,
+    "accuracy": 0.7770585693073256,
+    "balanced_accuracy": 0.6957015674431059,
+    "mcc": 0.24917508932188345,
+    "claimant_recall": 0.7925727255294865,
+    "respondent_recall": 0.5988304093567252,
+    "claimant_share_answered": 0.7612306341349796,
+    "base_rate": 0.919923759926939
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.4678641594162223,
+    "balanced_accuracy": 0.5126722209265162,
+    "mcc": 0.021926745917718364,
+    "claimant_recall": 0.42651403249630726,
+    "respondent_recall": 0.5988304093567252,
+    "claimant_share_answered": 0.4204322200392927,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.04260595919113332,
+     0.07041288798570995
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000064,
+    "accuracy": 0.9319094876822127,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.9319094876822127,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.9319094876822067,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.42651403249630726,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.42651403249630726,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.42651403249630726,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.5988304093567252,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.5988304093567252,
+     "claimant_share_answered": 0.40116959064327484,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000064,
+     "accuracy": 0.9319094876822127,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.9319094876822127,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.9319094876822067,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.7770585693073252,
+    "50% default / 50% candidate contested": 0.6998868235492175,
+    "contested only (0% default)": 0.46786415941622234,
+    "default only (100% default)": 0.9319094876822127
+   }
+  },
+  "x_zsr_at_filing": {
+   "label": "Sarvam zsr procedure-masked (v2 extract; S2)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000324,
+    "accuracy": 0.6243625451301089,
+    "balanced_accuracy": 0.6858507698934067,
+    "mcc": 0.20459779910009743,
+    "claimant_recall": 0.6126372123014332,
+    "respondent_recall": 0.7590643274853801,
+    "claimant_share_answered": 0.5828727505659194,
+    "base_rate": 0.9199237599269375
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.4403592478248667,
+    "balanced_accuracy": 0.5493992243039899,
+    "mcc": 0.09075290853503412,
+    "claimant_recall": 0.3397341211225997,
+    "respondent_recall": 0.7590643274853801,
+    "claimant_share_answered": 0.31602582093741227,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     0.04594532444185333,
+     0.13120065385680205
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000226,
+    "accuracy": 0.7165151800427426,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.7165151800427426,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.7165151800427264,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.3397341211225997,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.3397341211225997,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.3397341211225997,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.7590643274853801,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.7590643274853801,
+     "claimant_share_answered": 0.2409356725146199,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000226,
+     "accuracy": 0.7165151800427426,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.7165151800427426,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.7165151800427264,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.6243625451301041,
+    "50% default / 50% candidate contested": 0.5784372139338047,
+    "contested only (0% default)": 0.4403592478248667,
+    "default only (100% default)": 0.7165151800427426
+   }
+  },
+  "first_zsr (description)": {
+   "label": "Sarvam zero-shot + retrieval (description, first run)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.000000000000018,
+    "accuracy": 0.7534048440693231,
+    "balanced_accuracy": 0.729293722652681,
+    "mcc": 0.27759665865487476,
+    "claimant_recall": 0.7580026499837245,
+    "respondent_recall": 0.7005847953216374,
+    "claimant_share_answered": 0.721280691618948,
+    "base_rate": 0.9199237599269386
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.40246982879595844,
+    "balanced_accuracy": 0.504465218931129,
+    "mcc": 0.008274533753543764,
+    "claimant_recall": 0.30834564254062036,
+    "respondent_recall": 0.7005847953216374,
+    "claimant_share_answered": 0.30620263822621385,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.04822706728238318,
+     0.05488195202216762
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000064,
+    "accuracy": 0.9291603159231793,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.9291603159231793,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.9291603159231732,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.30834564254062036,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.30834564254062036,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.30834564254062036,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.7005847953216374,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.7005847953216374,
+     "claimant_share_answered": 0.2994152046783626,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000064,
+     "accuracy": 0.9291603159231793,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.9291603159231793,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.9291603159231732,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.7534048440693226,
+    "50% default / 50% candidate contested": 0.6658150723595688,
+    "contested only (0% default)": 0.40246982879595844,
+    "default only (100% default)": 0.9291603159231793
+   }
+  },
+  "d_zsr_at_filing": {
+   "label": "Sarvam zsr procedure-masked (description; S2)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 1.0000000000000369,
+    "accuracy": 0.5559261592171355,
+    "balanced_accuracy": 0.7132547952073477,
+    "mcc": 0.2315503115339179,
+    "claimant_recall": 0.525924795093058,
+    "respondent_recall": 0.9005847953216374,
+    "claimant_share_answered": 0.4917715107375296,
+    "base_rate": 0.9199237599269372
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.40387314061184393,
+    "balanced_accuracy": 0.5738152927863726,
+    "mcc": 0.15435552783663722,
+    "claimant_recall": 0.24704579025110782,
+    "respondent_recall": 0.9005847953216374,
+    "claimant_share_answered": 0.21161942183553187,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     0.12218608649550736,
+     0.18992582287547544
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.000000000000033,
+    "accuracy": 0.6320774375697921,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.6320774375697921,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.6320774375697712,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.24704579025110782,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.24704579025110782,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.24704579025110782,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.9005847953216374,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.9005847953216374,
+     "claimant_share_answered": 0.09941520467836257,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.000000000000033,
+     "accuracy": 0.6320774375697921,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.6320774375697921,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.6320774375697712,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.5559261592171345,
+    "50% default / 50% candidate contested": 0.517975289090818,
+    "contested only (0% default)": 0.40387314061184393,
+    "default only (100% default)": 0.6320774375697921
+   }
+  },
+  "d_pipeline_gate_off": {
+   "label": "Pipeline, gate off (description)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 0.9998126871577374,
+    "accuracy": 0.7849197146719724,
+    "balanced_accuracy": 0.587857199524597,
+    "mcc": 0.12118474770790778,
+    "claimant_recall": 0.8224980247801882,
+    "respondent_recall": 0.3532163742690059,
+    "claimant_share_answered": 0.8083915856609286,
+    "base_rate": 0.919923759926939
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 0.9994386752736458,
+    "accuracy": 0.438394611282627,
+    "balanced_accuracy": 0.40925220485976144,
+    "mcc": -0.15504420504263627,
+    "claimant_recall": 0.465288035450517,
+    "respondent_recall": 0.3532163742690059,
+    "claimant_share_answered": 0.5085650098286998,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.20218224723908138,
+     -0.10994966922467217
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 1.0000000000000038,
+    "accuracy": 0.958466611974195,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.958466611974195,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.9584666119741914,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.465288035450517,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.465288035450517,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.465288035450517,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 0.9976608187134502,
+     "accuracy": 0.3532163742690059,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.3532163742690059,
+     "claimant_share_answered": 0.6459554513481829,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 1.0000000000000038,
+     "accuracy": 0.958466611974195,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.958466611974195,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.9584666119741914,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.7849197146719715,
+    "50% default / 50% candidate contested": 0.698430611628411,
+    "contested only (0% default)": 0.438394611282627,
+    "default only (100% default)": 0.958466611974195
+   }
+  },
+  "first_pipeline_gated (description)": {
+   "label": "Pipeline, gated (description, first run)",
+   "pooled_all": {
+    "n": 5661,
+    "weighted_n": 10677.3,
+    "coverage": 0.7251651853420881,
+    "accuracy": 0.6296477642877738,
+    "balanced_accuracy": 0.37960059343023733,
+    "mcc": -0.14216328945363696,
+    "claimant_recall": 0.6773298418312349,
+    "respondent_recall": 0.08187134502923976,
+    "claimant_share_answered": 0.9200717335173806,
+    "base_rate": 0.919923759926938
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 0.5408363738422678,
+    "accuracy": 0.2733651417344934,
+    "balanced_accuracy": 0.20784852332702755,
+    "mcc": -0.49974200024154936,
+    "claimant_recall": 0.33382570162481534,
+    "respondent_recall": 0.08187134502923976,
+    "claimant_share_answered": 0.7135443694862481,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.5318766481893332,
+     -0.4671875642601783
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "weighted_n": 7114.3,
+    "coverage": 0.8174808444568449,
+    "accuracy": 0.8080814278291657,
+    "balanced_accuracy": null,
+    "mcc": 0.0,
+    "claimant_recall": 0.8080814278291657,
+    "respondent_recall": null,
+    "claimant_share_answered": 0.9885019732371535,
+    "base_rate": 1.0
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 0.5118168389955687,
+     "accuracy": 0.33382570162481534,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.33382570162481534,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.6522366522366523,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 0.632748538011696,
+     "accuracy": 0.08187134502923976,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.08187134502923976,
+     "claimant_share_answered": 0.8706099815157117,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "weighted_n": 7114.3,
+     "coverage": 0.8174808444568449,
+     "accuracy": 0.8080814278291657,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.8080814278291657,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.9885019732371535,
+     "base_rate": 1.0
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": 0.6296477642877725,
+    "50% default / 50% candidate contested": 0.5407232847818295,
+    "contested only (0% default)": 0.2733651417344934,
+    "default only (100% default)": 0.8080814278291657
+   }
+  },
+  "llama_x_zs": {
+   "label": "Llama 3.1 8B zero-shot (v2 extract)",
+   "pooled_all": {
+    "n": 5661,
+    "not_run": true,
+    "partial": 3670
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.59865282065675,
+    "balanced_accuracy": 0.5142804080610192,
+    "mcc": 0.02593310685265831,
+    "claimant_recall": 0.6765140324963073,
+    "respondent_recall": 0.352046783625731,
+    "claimant_share_answered": 0.6696603985405557,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.02684251927521109,
+     0.07083139341823276
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "not_run": true,
+    "partial": 107
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.6765140324963073,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.6765140324963073,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.6765140324963073,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.352046783625731,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.352046783625731,
+     "claimant_share_answered": 0.6479532163742691,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "not_run": true,
+     "partial": 107
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": null,
+    "50% default / 50% candidate contested": null,
+    "contested only (0% default)": 0.59865282065675,
+    "default only (100% default)": null
+   }
+  },
+  "llama_x_zsr": {
+   "label": "Llama 3.1 8B zero-shot + retrieval (v2 extract)",
+   "pooled_all": {
+    "n": 5661,
+    "not_run": true,
+    "partial": 3670
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 0.9988773505472917,
+    "accuracy": 0.5189447095144541,
+    "balanced_accuracy": 0.46464428550450476,
+    "mcc": -0.06131062508388323,
+    "claimant_recall": 0.5690546528803545,
+    "respondent_recall": 0.36023391812865496,
+    "claimant_share_answered": 0.586119696543973,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.1184661965915115,
+     -0.013487178677423722
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "not_run": true,
+    "partial": 107
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 0.9992614475627769,
+     "accuracy": 0.5690546528803545,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.5690546528803545,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.5694752402069475,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 0.9976608187134502,
+     "accuracy": 0.36023391812865496,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.36023391812865496,
+     "claimant_share_answered": 0.6389214536928488,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "not_run": true,
+     "partial": 107
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": null,
+    "50% default / 50% candidate contested": null,
+    "contested only (0% default)": 0.5189447095144541,
+    "default only (100% default)": null
+   }
+  },
+  "qwen_x_zs": {
+   "label": "Qwen2.5 7B zero-shot (v2 extract)",
+   "pooled_all": {
+    "n": 5661,
+    "not_run": true,
+    "partial": 3670
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 1.0,
+    "accuracy": 0.5433623351108616,
+    "balanced_accuracy": 0.472304499555141,
+    "mcc": -0.04879116899757491,
+    "claimant_recall": 0.6089364844903988,
+    "respondent_recall": 0.33567251461988307,
+    "claimant_share_answered": 0.6222284591636261,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.1025368215575465,
+     -0.0010154302010771392
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "not_run": true,
+    "partial": 107
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.6089364844903988,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.6089364844903988,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.6089364844903988,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 1.0,
+     "accuracy": 0.33567251461988307,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.33567251461988307,
+     "claimant_share_answered": 0.664327485380117,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "not_run": true,
+     "partial": 107
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": null,
+    "50% default / 50% candidate contested": null,
+    "contested only (0% default)": 0.5433623351108616,
+    "default only (100% default)": null
+   }
+  },
+  "qwen_x_zsr": {
+   "label": "Qwen2.5 7B zero-shot + retrieval (v2 extract)",
+   "pooled_all": {
+    "n": 5661,
+    "not_run": true,
+    "partial": 3670
+   },
+   "candidate_contested": {
+    "n": 3563,
+    "weighted_n": 3563.0,
+    "coverage": 0.9997193376368229,
+    "accuracy": 0.630648330058939,
+    "balanced_accuracy": 0.4953134312887092,
+    "mcc": -0.009343403227626685,
+    "claimant_recall": 0.7555391432791728,
+    "respondent_recall": 0.23508771929824562,
+    "claimant_share_answered": 0.7577203818079731,
+    "base_rate": 0.7600336794835812,
+    "mcc_ci95": [
+     -0.05231046448388388,
+     0.031278981441972664
+    ]
+   },
+   "ex_parte": {
+    "n": 2098,
+    "not_run": true,
+    "partial": 107
+   },
+   "by_ending": {
+    "decreed": {
+     "n": 2708,
+     "weighted_n": 2708.0,
+     "coverage": 1.0,
+     "accuracy": 0.7555391432791728,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": 0.7555391432791728,
+     "respondent_recall": null,
+     "claimant_share_answered": 0.7555391432791728,
+     "base_rate": 1.0
+    },
+    "dismissed": {
+     "n": 855,
+     "weighted_n": 855.0,
+     "coverage": 0.9988304093567252,
+     "accuracy": 0.23508771929824562,
+     "balanced_accuracy": null,
+     "mcc": 0.0,
+     "claimant_recall": null,
+     "respondent_recall": 0.23508771929824562,
+     "claimant_share_answered": 0.7646370023419203,
+     "base_rate": 0.0
+    },
+    "ex_parte_decreed": {
+     "n": 2098,
+     "not_run": true,
+     "partial": 107
+    }
+   },
+   "fixed_mix_accuracy": {
+    "registered weighted mix (dev population of winner-task cases)": null,
+    "50% default / 50% candidate contested": null,
+    "contested only (0% default)": 0.630648330058939,
+    "default only (100% default)": null
+   }
+  }
+ },
+ "mixes": {
+  "registered weighted mix (dev population of winner-task cases)": {
+   "dismissed": 0.0801,
+   "ex_parte_decreed": 0.6663,
+   "decreed": 0.2536
+  },
+  "50% default / 50% candidate contested": {
+   "ex_parte_decreed": 0.5,
+   "decreed": 0.38,
+   "dismissed": 0.12
+  },
+  "contested only (0% default)": {
+   "ex_parte_decreed": 0.0,
+   "decreed": 0.76,
+   "dismissed": 0.24
+  },
+  "default only (100% default)": {
+   "ex_parte_decreed": 1.0,
+   "decreed": 0.0,
+   "dismissed": 0.0
+  }
+ },
+ "default_share_curve": {
+  "always_claimant": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.7600336794835812
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.7720319955094022
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.7840303115352231
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.7960286275610441
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.808026943586865
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.8200252596126859
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.8320235756385068
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.8440218916643278
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.8560202076901487
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.8680185237159697
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.8800168397417907
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.8920151557676116
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.9040134717934325
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.9160117878192535
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.9280101038450743
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.9400084198708953
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.9520067358967162
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.9640050519225372
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.9760033679483582
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.9880016839741791
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 1.0
+   }
+  ],
+  "ending_aware_rule": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.7600336794835812
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.7720319955094022
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.7840303115352231
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.7960286275610441
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.808026943586865
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.8200252596126859
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.8320235756385068
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.8440218916643278
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.8560202076901487
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.8680185237159697
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.8800168397417907
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.8920151557676116
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.9040134717934325
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.9160117878192535
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.9280101038450743
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.9400084198708953
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.9520067358967162
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.9640050519225372
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.9760033679483582
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.9880016839741791
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 1.0
+   }
+  ],
+  "case_type_lr": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.7538591074936851
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.7488687825655035
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.7438784576373219
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.7388881327091402
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.7338978077809587
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.7289074828527771
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.7239171579245954
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.7189268329964138
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.7139365080682323
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.7089461831400508
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.703955858211869
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.6989655332836874
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.6939752083555057
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.6889848834273242
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.6839945584991426
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.679004233570961
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.6740139086427793
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.6690235837145978
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.6640332587864162
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.6590429338582345
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.6540526089300529
+   }
+  ],
+  "tfidf_lr": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.7662082514734774
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.7777142866876433
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.7892203219018095
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.8007263571159753
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.8122323923301416
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.8237384275443074
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.8352444627584733
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.8467504979726395
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.8582565331868054
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.8697625684009714
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.8812686036151374
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.8927746388293034
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.9042806740434695
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.9157867092576354
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.9272927444718015
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.9387987796859675
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.9503048149001334
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.9618108501142995
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.9733168853284654
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.9848229205426315
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.9963289557567975
+   }
+  ],
+  "inlegalbert_description": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.7808026943586865
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.7886764901200269
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.7965502858813672
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.8044240816427076
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.812297877404048
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.8201716731653883
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.8280454689267287
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.8359192646880691
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.8437930604494095
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.8516668562107499
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.8595406519720901
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.8674144477334305
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.8752882434947709
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.8831620392561113
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.8910358350174515
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.8989096307787919
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.9067834265401323
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.9146572223014726
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.922531018062813
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.9304048138241533
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.9382786095854937
+   }
+  ],
+  "inlegalbert_extract": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.6806062307044626
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.6915461654659891
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.7024861002275158
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.7134260349890423
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.7243659697505691
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.7353059045120955
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.7462458392736222
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.7571857740351489
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.7681257087966755
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.7790656435582022
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.7900055783197286
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.8009455130812553
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.8118854478427819
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.8228253826043085
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.833765317365835
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.8447052521273617
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.8556451868888884
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.866585121650415
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.8775250564119416
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.8884649911734682
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.8994049259349948
+   }
+  ],
+  "procedure_only": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.24052764524277295
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.27260577353536103
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.30468390182794913
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.33676203012053724
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.36884015841312534
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.4009182867057134
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.4329964149983015
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.4650745432908896
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.4971526715834777
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.5292307998760658
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.5613089281686539
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.593387056461242
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.6254651847538301
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.6575433130464181
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.6896214413390062
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.7216995696315944
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.7537776979241825
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.7858558262167705
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.8179339545093586
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.8500120828019467
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.8820902110945348
+   }
+  ],
+  "retrieval_top1": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.4325007016559079
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.4444733292886662
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.4564459569214244
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.4684185845541826
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.48039121218694086
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.4923638398196991
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.5043364674524573
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.5163090950852155
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.5282817227179738
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.540254350350732
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.5522269779834903
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.5641996056162485
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.5761722332490067
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.588144860881765
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.6001174885145232
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.6120901161472814
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.6240627437800397
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.6360353714127979
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.6480079990455561
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.6599806266783144
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.6719532543110726
+   }
+  ],
+  "metadata_length": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.7516138085882683
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.7493751242762311
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.747136439964194
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.7448977556521568
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.7426590713401198
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.7404203870280825
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.7381817027160452
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.7359430184040081
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.7337043340919709
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.7314656497799339
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.7292269654678967
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.7269882811558595
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.7247495968438222
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.7225109125317851
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.720272228219748
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.7180335439077108
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.7157948595956736
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.7135561752836364
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.7113174909715992
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.7090788066595621
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.7068401223475249
+   }
+  ],
+  "d_zs": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.40387314061184393
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.4302859112189003
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.45669868182595674
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.4831114524330131
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.5095242230400696
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.5359369936471261
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.5623497642541824
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.5887625348612389
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.6151753054682954
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.6415880760753517
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.6680008466824081
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.6944136172894646
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.720826387896521
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.7472391585035774
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.7736519291106339
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.8000646997176902
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.8264774703247467
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.8528902409318031
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.8793030115388595
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.9057157821459159
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.9321285527529724
+   }
+  ],
+  "x_zs": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.4925624473758069
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.5151869735191839
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.5378114996625609
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.5604360258059379
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.5830605519493149
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.6056850780926918
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.6283096042360687
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.6509341303794458
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.6735586565228229
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.6961831826661998
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.7188077088095768
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.7414322349529539
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.7640567610963308
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.7866812872397078
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.8093058133830847
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.8319303395264618
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.8545548656698387
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.8771793918132157
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.8998039179565928
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.9224284440999697
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.9450529702433467
+   }
+  ],
+  "x_zsr": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.4678641594162223
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.4910664258295218
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.5142686922428213
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.5374709586561208
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.5606732250694204
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.5838754914827199
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.6070777578960194
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.630280024309319
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.6534822907226184
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.676684557135918
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.6998868235492175
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.7230890899625171
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.7462913563758165
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.769493622789116
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.7926958892024156
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.815898155615715
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.8391004220290146
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.8623026884423142
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.8855049548556138
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.9087072212689131
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.9319094876822127
+   }
+  ],
+  "x_zsr_at_filing": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.4403592478248667
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.45416704443576045
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.4679748410466543
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.4817826376575481
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.49559043426844185
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.5093982308793357
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.5232060274902295
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.5370138241011233
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.550821620712017
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.5646294173229108
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.5784372139338047
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.5922450105446985
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.6060528071555923
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.619860603766486
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.6336684003773798
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.6474761969882736
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.6612839935991673
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.6750917902100613
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.688899586820955
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.7027073834318488
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.7165151800427426
+   }
+  ],
+  "first_zsr (description)": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.40246982879595844
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.42880435315231946
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.45513887750868054
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.4814734018650415
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.5078079262214026
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.5341424505777637
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.5604769749341247
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.5868114992904857
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.6131460236468468
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.6394805480032079
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.6658150723595688
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.6921495967159299
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.718484121072291
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.744818645428652
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.771153169785013
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.7974876941413741
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.8238222184977351
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.8501567428540961
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.8764912672104572
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.9028257915668182
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.9291603159231793
+   }
+  ],
+  "d_zsr_at_filing": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.40387314061184393
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.4152833554597413
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.42669357030763877
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.4381037851555361
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.4495140000034336
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.46092421485133095
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.47233442969922834
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.48374464454712574
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.4951548593950232
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.5065650742429206
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.517975289090818
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.5293855039387154
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.5407957187866128
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.5522059336345102
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.5636161484824076
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.575026363330305
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.5864365781782025
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.5978467930260999
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.6092570078739972
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.6206672227218946
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.6320774375697921
+   }
+  ],
+  "d_pipeline_gate_off": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.438394611282627
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.4643982113172054
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.49040181135178385
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.5164054113863622
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.5424090114209407
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.568412611455519
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.5944162114900975
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.6204198115246758
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.6464234115592542
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.6724270115938327
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.698430611628411
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.7244342116629895
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.7504378116975678
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.7764414117321463
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.8024450117667247
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.828448611801303
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.8544522118358815
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.8804558118704598
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.9064594119050382
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.9324630119396166
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.958466611974195
+   }
+  ],
+  "first_pipeline_gated (description)": [
+   {
+    "default_share": 0.0,
+    "pooled_accuracy": 0.2733651417344934
+   },
+   {
+    "default_share": 0.05,
+    "pooled_accuracy": 0.300100956039227
+   },
+   {
+    "default_share": 0.1,
+    "pooled_accuracy": 0.32683677034396064
+   },
+   {
+    "default_share": 0.15,
+    "pooled_accuracy": 0.35357258464869423
+   },
+   {
+    "default_share": 0.2,
+    "pooled_accuracy": 0.3803083989534279
+   },
+   {
+    "default_share": 0.25,
+    "pooled_accuracy": 0.4070442132581615
+   },
+   {
+    "default_share": 0.3,
+    "pooled_accuracy": 0.433780027562895
+   },
+   {
+    "default_share": 0.35,
+    "pooled_accuracy": 0.4605158418676287
+   },
+   {
+    "default_share": 0.4,
+    "pooled_accuracy": 0.4872516561723623
+   },
+   {
+    "default_share": 0.45,
+    "pooled_accuracy": 0.5139874704770959
+   },
+   {
+    "default_share": 0.5,
+    "pooled_accuracy": 0.5407232847818295
+   },
+   {
+    "default_share": 0.55,
+    "pooled_accuracy": 0.5674590990865631
+   },
+   {
+    "default_share": 0.6,
+    "pooled_accuracy": 0.5941949133912967
+   },
+   {
+    "default_share": 0.65,
+    "pooled_accuracy": 0.6209307276960304
+   },
+   {
+    "default_share": 0.7,
+    "pooled_accuracy": 0.6476665420007639
+   },
+   {
+    "default_share": 0.75,
+    "pooled_accuracy": 0.6744023563054977
+   },
+   {
+    "default_share": 0.8,
+    "pooled_accuracy": 0.7011381706102313
+   },
+   {
+    "default_share": 0.85,
+    "pooled_accuracy": 0.7278739849149648
+   },
+   {
+    "default_share": 0.9,
+    "pooled_accuracy": 0.7546097992196984
+   },
+   {
+    "default_share": 0.95,
+    "pooled_accuracy": 0.7813456135244321
+   },
+   {
+    "default_share": 1.0,
+    "pooled_accuracy": 0.8080814278291657
+   }
+  ]
+ },
+ "rank_by_pooled_accuracy": {
+  "always_claimant": 1,
+  "ending_aware_rule": 2,
+  "tfidf_lr": 3,
+  "inlegalbert_description": 4,
+  "inlegalbert_extract": 5,
+  "x_zs": 6,
+  "d_pipeline_gate_off": 7,
+  "x_zsr": 8,
+  "d_zs": 9,
+  "first_zsr (description)": 10,
+  "metadata_length": 11,
+  "case_type_lr": 12,
+  "procedure_only": 13,
+  "x_zsr_at_filing": 14,
+  "retrieval_top1": 15,
+  "d_zsr_at_filing": 16
+ },
+ "rank_by_contested_mcc": {
+  "case_type_lr": 1,
+  "inlegalbert_description": 2,
+  "metadata_length": 3,
+  "inlegalbert_extract": 4,
+  "d_zsr_at_filing": 5,
+  "tfidf_lr": 6,
+  "x_zsr_at_filing": 7,
+  "llama_x_zs": 8,
+  "x_zs": 9,
+  "x_zsr": 10,
+  "first_zsr (description)": 11,
+  "always_claimant": 12,
+  "ending_aware_rule": 13,
+  "d_zs": 14,
+  "qwen_x_zsr": 15,
+  "qwen_x_zs": 16,
+  "llama_x_zsr": 17,
+  "d_pipeline_gate_off": 18,
+  "procedure_only": 19,
+  "retrieval_top1": 20
+ },
+ "spearman_pooled_accuracy_vs_contested_mcc": 0.05294117647058827,
+ "abstention": {
+  "first_pipeline_gated (description)": {
+   "candidate_contested": {
+    "n_all": 3563,
+    "n_answered": 1927,
+    "coverage": 0.5408363738422678,
+    "answered_only": {
+     "accuracy": 0.5054488842760768,
+     "mcc": -0.21704958263315688,
+     "confusion": {
+      "tp": 904,
+      "fn": 482,
+      "fp": 471,
+      "tn": 70
+     },
+     "claimant_recall": 0.6522366522366523,
+     "respondent_recall": 0.12939001848428835
+    },
+    "zero_credit_all_cases": {
+     "accuracy": 0.2733651417344934,
+     "balanced_accuracy": 0.20784852332702755
+    },
+    "sensitivity_abstain_is_opposite_answer": {
+     "mcc": -0.49974200024154936,
+     "note": "the registered convention (abstention scored as the opposite of the real winner); kept only as a labelled sensitivity row"
+    },
+    "abstained": 1636
+   },
+   "all_winner_task": {
+    "n_all": 5661,
+    "n_answered": 3631,
+    "coverage": 0.6414061119943473,
+    "answered_only": {
+     "accuracy": 0.7323051500963922,
+     "mcc": -0.03202993719869196,
+     "confusion": {
+      "tp": 2589,
+      "fn": 501,
+      "fp": 471,
+      "tn": 70
+     },
+     "claimant_recall": 0.8378640776699029,
+     "respondent_recall": 0.12939001848428835
+    },
+    "zero_credit_all_cases": {
+     "accuracy": 0.46970499911676383,
+     "balanced_accuracy": 0.3102864840002628
+    },
+    "sensitivity_abstain_is_opposite_answer": {
+     "mcc": -0.27688382623880775,
+     "note": "the registered convention (abstention scored as the opposite of the real winner); kept only as a labelled sensitivity row"
+    },
+    "abstained": 2030
+   },
+   "ex_parte": {
+    "n_all": 2098,
+    "n_answered": 1704,
+    "coverage": 0.8122020972354623,
+    "answered_only": {
+     "accuracy": 0.988849765258216,
+     "mcc": 0.0,
+     "confusion": {
+      "tp": 1685,
+      "fn": 19,
+      "fp": 0,
+      "tn": 0
+     },
+     "claimant_recall": 0.988849765258216,
+     "respondent_recall": null
+    },
+    "zero_credit_all_cases": {
+     "accuracy": 0.8031458531935176,
+     "balanced_accuracy": null
+    },
+    "sensitivity_abstain_is_opposite_answer": {
+     "mcc": 0.0,
+     "note": "the registered convention (abstention scored as the opposite of the real winner); kept only as a labelled sensitivity row"
+    },
+    "abstained": 394
+   },
+   "risk_coverage_contested": [
+    {
+     "coverage_of_all": 0.026943586865001402,
+     "accuracy": 0.4791666666666667,
+     "risk": 0.5208333333333333,
+     "n": 96
+    },
+    {
+     "coverage_of_all": 0.054167836093179905,
+     "accuracy": 0.2849740932642487,
+     "risk": 0.7150259067357513,
+     "n": 193
+    },
+    {
+     "coverage_of_all": 0.08111142295818131,
+     "accuracy": 0.45674740484429066,
+     "risk": 0.5432525951557093,
+     "n": 289
+    },
+    {
+     "coverage_of_all": 0.10805500982318271,
+     "accuracy": 0.509090909090909,
+     "risk": 0.49090909090909096,
+     "n": 385
+    },
+    {
+     "coverage_of_all": 0.1352792590513612,
+     "accuracy": 0.475103734439834,
+     "risk": 0.524896265560166,
+     "n": 482
+    },
+    {
+     "coverage_of_all": 0.16222284591636263,
+     "accuracy": 0.4913494809688581,
+     "risk": 0.5086505190311419,
+     "n": 578
+    },
+    {
+     "coverage_of_all": 0.18916643278136402,
+     "accuracy": 0.5385756676557863,
+     "risk": 0.46142433234421365,
+     "n": 674
+    },
+    {
+     "coverage_of_all": 0.2163906820095425,
+     "accuracy": 0.49546044098573283,
+     "risk": 0.5045395590142672,
+     "n": 771
+    },
+    {
+     "coverage_of_all": 0.24333426887454393,
+     "accuracy": 0.5017301038062284,
+     "risk": 0.4982698961937716,
+     "n": 867
+    },
+    {
+     "coverage_of_all": 0.2705585181027224,
+     "accuracy": 0.47925311203319504,
+     "risk": 0.5207468879668049,
+     "n": 964
+    },
+    {
+     "coverage_of_all": 0.29750210496772383,
+     "accuracy": 0.4867924528301887,
+     "risk": 0.5132075471698113,
+     "n": 1060
+    },
+    {
+     "coverage_of_all": 0.32444569183272526,
+     "accuracy": 0.4939446366782007,
+     "risk": 0.5060553633217992,
+     "n": 1156
+    },
+    {
+     "coverage_of_all": 0.3516699410609037,
+     "accuracy": 0.48922585794094176,
+     "risk": 0.5107741420590582,
+     "n": 1253
+    },
+    {
+     "coverage_of_all": 0.37861352792590514,
+     "accuracy": 0.4877687175685693,
+     "risk": 0.5122312824314307,
+     "n": 1349
+    },
+    {
+     "coverage_of_all": 0.40555711479090656,
+     "accuracy": 0.48719723183391006,
+     "risk": 0.5128027681660899,
+     "n": 1445
+    },
+    {
+     "coverage_of_all": 0.432781364019085,
+     "accuracy": 0.4980544747081712,
+     "risk": 0.5019455252918288,
+     "n": 1542
+    },
+    {
+     "coverage_of_all": 0.45972495088408644,
+     "accuracy": 0.5024420024420024,
+     "risk": 0.49755799755799757,
+     "n": 1638
+    },
+    {
+     "coverage_of_all": 0.48666853774908786,
+     "accuracy": 0.5074971164936563,
+     "risk": 0.49250288350634375,
+     "n": 1734
+    },
+    {
+     "coverage_of_all": 0.5138927869772664,
+     "accuracy": 0.5057345712725286,
+     "risk": 0.49426542872747137,
+     "n": 1831
+    },
+    {
+     "coverage_of_all": 0.5408363738422678,
+     "accuracy": 0.5054488842760768,
+     "risk": 0.4945511157239232,
+     "n": 1927
+    }
+   ]
+  },
+  "d_pipeline_gate_off (confidence only; never abstains)": {
+   "risk_coverage_contested": [
+    {
+     "coverage_of_all": 0.04995790064552343,
+     "accuracy": 0.17415730337078653,
+     "risk": 0.8258426966292135,
+     "n": 178
+    },
+    {
+     "coverage_of_all": 0.09991580129104687,
+     "accuracy": 0.19101123595505617,
+     "risk": 0.8089887640449438,
+     "n": 356
+    },
+    {
+     "coverage_of_all": 0.14987370193657032,
+     "accuracy": 0.19662921348314608,
+     "risk": 0.8033707865168539,
+     "n": 534
+    },
+    {
+     "coverage_of_all": 0.19983160258209373,
+     "accuracy": 0.3553370786516854,
+     "risk": 0.6446629213483146,
+     "n": 712
+    },
+    {
+     "coverage_of_all": 0.24978950322761717,
+     "accuracy": 0.3438202247191011,
+     "risk": 0.6561797752808989,
+     "n": 890
+    },
+    {
+     "coverage_of_all": 0.29974740387314064,
+     "accuracy": 0.32771535580524347,
+     "risk": 0.6722846441947565,
+     "n": 1068
+    },
+    {
+     "coverage_of_all": 0.34970530451866405,
+     "accuracy": 0.33868378812199035,
+     "risk": 0.6613162118780096,
+     "n": 1246
+    },
+    {
+     "coverage_of_all": 0.39966320516418746,
+     "accuracy": 0.40870786516853935,
+     "risk": 0.5912921348314606,
+     "n": 1424
+    },
+    {
+     "coverage_of_all": 0.44962110580971093,
+     "accuracy": 0.38764044943820225,
+     "risk": 0.6123595505617978,
+     "n": 1602
+    },
+    {
+     "coverage_of_all": 0.49957900645523434,
+     "accuracy": 0.4067415730337079,
+     "risk": 0.5932584269662922,
+     "n": 1780
+    },
+    {
+     "coverage_of_all": 0.5498175694639349,
+     "accuracy": 0.37570188871873406,
+     "risk": 0.624298111281266,
+     "n": 1959
+    },
+    {
+     "coverage_of_all": 0.5997754701094583,
+     "accuracy": 0.3926064576509125,
+     "risk": 0.6073935423490875,
+     "n": 2137
+    },
+    {
+     "coverage_of_all": 0.6497333707549817,
+     "accuracy": 0.4043196544276458,
+     "risk": 0.5956803455723543,
+     "n": 2315
+    },
+    {
+     "coverage_of_all": 0.6996912714005052,
+     "accuracy": 0.4063377456879262,
+     "risk": 0.5936622543120738,
+     "n": 2493
+    },
+    {
+     "coverage_of_all": 0.7496491720460287,
+     "accuracy": 0.40546611755896667,
+     "risk": 0.5945338824410333,
+     "n": 2671
+    },
+    {
+     "coverage_of_all": 0.7996070726915521,
+     "accuracy": 0.4089154089154089,
+     "risk": 0.5910845910845911,
+     "n": 2849
+    },
+    {
+     "coverage_of_all": 0.8495649733370755,
+     "accuracy": 0.4122893954410307,
+     "risk": 0.5877106045589693,
+     "n": 3027
+    },
+    {
+     "coverage_of_all": 0.8995228739825989,
+     "accuracy": 0.4199687987519501,
+     "risk": 0.58003120124805,
+     "n": 3205
+    },
+    {
+     "coverage_of_all": 0.9494807746281224,
+     "accuracy": 0.43363878214602425,
+     "risk": 0.5663612178539758,
+     "n": 3383
+    },
+    {
+     "coverage_of_all": 0.9994386752736458,
+     "accuracy": 0.4386408312271834,
+     "risk": 0.5613591687728166,
+     "n": 3561
+    }
+   ],
+   "candidate_contested": {
+    "n_all": 3563,
+    "n_answered": 3561,
+    "coverage": 0.9994386752736458,
+    "answered_only": {
+     "accuracy": 0.4386408312271834,
+     "mcc": -0.1542412119142796,
+     "confusion": {
+      "tp": 1260,
+      "fn": 1448,
+      "fp": 551,
+      "tn": 302
+     },
+     "claimant_recall": 0.465288035450517,
+     "respondent_recall": 0.3540445486518171
+    },
+    "zero_credit_all_cases": {
+     "accuracy": 0.438394611282627,
+     "balanced_accuracy": 0.40925220485976144
+    },
+    "sensitivity_abstain_is_opposite_answer": {
+     "mcc": -0.15504420504263627,
+     "note": "the registered convention (abstention scored as the opposite of the real winner); kept only as a labelled sensitivity row"
+    },
+    "abstained": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "script": "backend/scripts/make_paper_results.py",
+ "commit": "df4fd4c",
+ "date": "2026-11-23",
+ "inputs_sha256_16": {
+  "hc_predictions": null,
+  "district_predictions": "d41d6f495a8be626",
+  "gate_off": null,
+  "relief": null,
+  "partial": null,
+  "flip": null,
+  "leak_pre": null,
+  "leak_role": null,
+  "leak_gen": null,
+  "freeze": "6bb734cf3c1075d4",
+  "name_recall": null,
+  "dev_table_review": "bafaf0d97768645e",
+  "nyaya_audit_checks": "f5fdb08b16c97237",
+  "contamination_scan": "c2e41616d641aebd"
+ },
+ "district_available": false,
+ "macros": 3187
+}
