@@ -28,3 +28,7 @@ The scripts run from `backend/` with Python 3.11 or later: `python -X utf8 -m sc
 * The salts that assigned case identifiers to the development and test splits are withheld: the split scripts read `PROJ_SPLIT_SALT` from the environment, so they run but do not reproduce the published splits. The released split assignments will come with the data package. The secret key for the released identifier hashes is not included either.
 * In this copy, one case number (docket pilot script and registration log), the split salts quoted in the registration log, and example judge names in code comments were replaced with placeholders. Nothing else in the registration log was changed.
 * Paths such as `data_cache/` point to local data that is not released.
+
+## Licence
+
+MIT (see `LICENSE`). The licence covers the code and the files in this repository only; it grants no rights to the court judgments, which are not included.
