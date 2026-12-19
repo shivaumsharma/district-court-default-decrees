@@ -359,7 +359,7 @@ def judge(case: dict, ai: dict) -> dict | None:
     # reliably finishes in ~1200-1700 tokens total.
     #
     # WHY THIS ASKS TWO BOOLEANS INSTEAD OF ONE "verdict" FIELD (see
-    # [[diginyaya_real_judgment_eval]]): the original single-field version
+    # the author's unreleased evaluation notes): the original single-field version
     # asked the model to blend "who won" and "how much/what relief" into one
     # holistic judgment. Verified directly against real cases: of 155 small-
     # claims cases the old judge labelled "opposite side wins", 152 had our
@@ -414,7 +414,7 @@ def judge(case: dict, ai: dict) -> dict | None:
     # temperature=0.0, not generate_json's 0.2 default: this is a comparison/
     # classification judgment, not creative drafting -- the same AI decision
     # compared against the same real outcome should always get the same
-    # verdict. Found via direct inspection: IK-EVAL-4862458's own `reason`
+    # verdict. Found via direct inspection: IK-EVAL-[id withheld]'s own `reason`
     # field said the court "denied application" while `real_outcome` (fed to
     # the SAME judge call) said the court "granted the plaintiff's
     # application" -- an internally contradictory verdict, i.e. judge noise,

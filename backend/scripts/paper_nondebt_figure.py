@@ -20,9 +20,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-P1 = ROOT / "backend" / "data_cache" / "paper1"
-OUT = ROOT / "research" / "paper" / "generated" / "figures"
-V3 = ROOT / "docs" / "paper" / "PAPER_V3_ANALYSES.md"
+# Paths are for this public repository: aggregate inputs live in results/, outputs go to paper/generated/figures/.
+RES = ROOT / "results"
+OUT = ROOT / "paper" / "generated" / "figures"
+V3 = RES / "PAPER_V3_ANALYSES.md"
 plt.rcParams.update({"font.family": "serif", "font.size": 11.5, "axes.spines.top": False, "axes.spines.right": False})
 BLUE, ORANGE, GREEN, RED, PURPLE = "#0072B2", "#D55E00", "#009E73", "#CC0000", "#7B3294"
 
@@ -40,8 +41,8 @@ def win_rates() -> dict:
 
 def main() -> int:
     w = win_rates()
-    s1 = json.loads((P1 / "swap_nondebt" / "s1_analysis.json").read_text(encoding="utf-8"))
-    r20 = json.loads((P1 / "r20" / "r20_analysis.json").read_text(encoding="utf-8"))["swap_no_hint"]
+    s1 = json.loads((RES / "json" / "s1_analysis.json").read_text(encoding="utf-8"))
+    r20 = json.loads((RES / "json" / "r20_analysis.json").read_text(encoding="utf-8"))["swap_no_hint"]
     fig = plt.figure(figsize=(10.5, 4.2))
     a = fig.add_axes([0.06, 0.22, 0.30, 0.66])
     b = fig.add_axes([0.50, 0.22, 0.40, 0.66])

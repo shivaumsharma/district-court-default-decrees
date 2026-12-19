@@ -17,10 +17,11 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-RF = ROOT / "backend" / "data_cache" / "paper1" / "review_fixes"
-OUT = ROOT / "research" / "paper" / "generated" / "figures"
-TAB = ROOT / "research" / "paper" / "sections_short" / "tab_headline_short.tex"
-S1 = ROOT / "backend" / "data_cache" / "paper1" / "swap_nondebt" / "s1_analysis.json"
+# Paths are for this public repository: aggregate inputs live in results/json/ and paper/generated/tables/, outputs go to paper/generated/figures/.
+RF = ROOT / "results" / "json"
+OUT = ROOT / "paper" / "generated" / "figures"
+TAB = ROOT / "paper" / "generated" / "tables" / "tab_headline_short.tex"
+S1 = ROOT / "results" / "json" / "s1_analysis.json"
 plt.rcParams.update({"font.family": "serif", "font.size": 11.5, "axes.spines.top": False, "axes.spines.right": False})
 BLUE, ORANGE, GREY, GREEN, RED = "#0072B2", "#D55E00", "#666666", "#009E73", "#CC0000"
 

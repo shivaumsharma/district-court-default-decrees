@@ -2,7 +2,7 @@
 
 Reuses the district corpus's own combined extract-and-classify step (scripts/source_free_judgments.extract_and_classify) so both sources produce the same fields
 (category, 120-200 word case_description, 80-150 word expected_outcome). Differences, all deliberate:
-  * Name redaction has a second net: party names are taken from the metadata title ("CS/881/2018 of A Vs B") and stripped from the generated text. The district source
+  * Name redaction has a second net: party names are taken from the metadata title ("CS/123/2018 of A Vs B") and stripped from the generated text. The district source
     has no such net.
   * The REAL WINNER comes from the court's own disposal field (decreed -> claimant, dismissed on the merits -> respondent), stored as `claimant_prevailed_real_label` so
     the scorer uses it instead of asking an LLM to read LLM-written text. `--validate-winner` then asks the LLM what the recorded outcome says and reports agreement with
@@ -43,7 +43,7 @@ def clean_text(raw: str) -> str:
 
 
 def party_names(title: str) -> list[str]:
-    """['NOVEX COMMUNICATIONS PVT.LTD', 'HOTEL SUNWAY MANOR'] from 'CS/881/2018 of NOVEX COMMUNICATIONS PVT.LTD Vs HOTEL SUNWAY MANOR'."""
+    """['ABC TRADERS PVT.LTD', 'XYZ HOTELS'] from 'CS/123/2018 of ABC TRADERS PVT.LTD Vs XYZ HOTELS'."""
     m = _TITLE.match(title or "")
     if not m:
         return []

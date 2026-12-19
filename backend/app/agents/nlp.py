@@ -42,7 +42,7 @@ SIGNAL_LEXICON: dict[str, list[str]] = {
     # eval set, to inject a fabricated "product misrepresentation" narrative
     # into Agent 3/5's prompts for a case that was never about a product at
     # all (a construction-firm profit-sharing dispute). See
-    # [[diginyaya_real_judgment_eval]] memory / IK-EVAL-125730407.
+    # the author's unreleased evaluation notes; IK-EVAL-[id withheld].
     "misrepresentation": ["misled", "misleading", "misrepresent", "not as described", "refurbished"],
     "warranty": ["warranty", "guarantee", "guaranteed"],
     "ecommerce": ["online", "website", "app", "ecommerce", "e-commerce", "marketplace", "ordered online"],
@@ -99,7 +99,7 @@ def dispute_label(dispute_type: str) -> str:
     return DISPUTE_TYPE_PROMPT_LABELS.get(dispute_type, "dispute")
 
 
-# Real-judgment testing (IK-EVAL-175380192, IK-EVAL-38336739 -- both bank-vs-
+# Real-judgment testing (IK-EVAL-[id withheld], IK-EVAL-[id withheld] -- both bank-vs-
 # defaulting-borrower recovery suits) found the direction of relief was
 # already correct (the respondent/borrower was correctly ordered to pay the
 # claimant/bank), but mediation.py's only monetary vocabulary
@@ -146,7 +146,7 @@ _RELIEF_TYPE_LEXICON: list[tuple[str, tuple[str, ...]]] = [
     # arbitration is a THRESHOLD/jurisdictional issue -- this forum isn't
     # deciding the merits at all, which should never be masked by an
     # incidental injunction/declaration/possession mention elsewhere in the
-    # same text (real-judgment testing: IK-EVAL-91437553 -- the real court
+    # same text (real-judgment testing: IK-EVAL-[id withheld] -- the real court
     # referred the parties to arbitration under the partnership deed's
     # clause, but the system had no such outcome available at all and
     # defaulted to a monetary compensation figure it should never have
@@ -226,7 +226,7 @@ _RELIEF_TYPE_LEXICON: list[tuple[str, tuple[str, ...]]] = [
     # multiple sampled cases (they ordered reinstatement + back wages, or
     # nothing, not a lump-sum payment).
     # NOTE: bare "reinstate"/"reinstatement"/"reinstated" deliberately
-    # excluded -- confirmed, via a real case (IK-EVAL-172879753, a housing
+    # excluded -- confirmed, via a real case (IK-EVAL-[id withheld], a housing
     # refund dispute), to false-positive on non-employment senses of the
     # same word ("...cancellations and reinstatements of sanctioned plans by
     # [a development authority]" -- reinstating an administrative approval,
@@ -243,7 +243,7 @@ _RELIEF_TYPE_LEXICON: list[tuple[str, tuple[str, ...]]] = [
     # of the property") rather than the narrower "vacant possession"/"hand
     # over possession"/"recover possession" phrasings, and South Indian
     # courts commonly use "ejectment" instead of "eviction" entirely (see
-    # IK-EVAL-98413367 -- a Bangalore ejectment suit that fell through to
+    # IK-EVAL-[id withheld] -- a Bangalore ejectment suit that fell through to
     # "monetary" and lost its correct possession relief type as a result).
     # Deliberately NOT adding a bare "possession of" trigger -- that false-
     # positived on cases merely describing a party's EXISTING possession as
@@ -322,7 +322,7 @@ _HEIRSHIP_DECLARATION_RE = re.compile(
 # real property_neighbor_disputes boundary cases use that exact phrase for a
 # physical dividing wall between two plots (a completely different fact
 # pattern from a co-ownership partition suit), confirmed via a real case
-# (IK-EVAL-194178256: "demolished a common partition wall") that would
+# (IK-EVAL-[id withheld]: "demolished a common partition wall") that would
 # otherwise misclassify an ejectment/injunction dispute as a partition suit.
 # Checked against the full property_neighbor_disputes corpus: 218/970 cases
 # contain the word "partition" at all, and exactly 1 of those is the wall/
@@ -445,11 +445,11 @@ _DEFENSE_SUBSTANCE_LEXICON = (
 # phrasing matched anything above). Adding it looked safe -- pure additive
 # lexicon coverage, no downweighting -- but POC-tested on the exact 24
 # cases it changes: 0 improved, 4 regressed (including the case that
-# motivated it, IK-EVAL-110485783, which stayed "mismatch" anyway). This is
+# motivated it, IK-EVAL-[id withheld], which stayed "mismatch" anyway). This is
 # now the THIRD reverted attempt at tenancy's over-granting pattern (the
 # c_strength > r_strength guard in mediation.py, this lexicon addition) --
 # the real signal driving it is still not identified. See
-# [[diginyaya_real_judgment_eval]].
+# the author's unreleased evaluation notes.
 
 # Pure threshold/procedural objections -- a SUBSET of
 # _DEFENSE_SUBSTANCE_LEXICON, not a separate list, so a defense containing
@@ -466,7 +466,7 @@ _DEFENSE_SUBSTANCE_LEXICON = (
 # substance's own docstring). This is a narrower, smaller-magnitude version
 # (a capped ceiling only on the PURE-procedural case, not a wholesale
 # rescoring) explicitly gated on a small-scale POC before any full run --
-# see [[diginyaya_real_judgment_eval]].
+# see the author's unreleased evaluation notes.
 _PROCEDURAL_ONLY_TERMS = frozenset({
     "lack of jurisdiction", "no jurisdiction", "jurisdiction", "limitation",
     "barred", "not maintainable", "maintainable", "locus standi",
@@ -529,7 +529,7 @@ def score_defense_substance(text: str) -> float:
     succeeded in real court. Not a free win, but a real net positive,
     unlike the two prior attempts. Do not widen this further (e.g. back to
     a flat split covering ANY defense, not just pure-procedural-only ones)
-    without a fresh proof-of-concept sample. See [[diginyaya_real_judgment_eval]].
+    without a fresh proof-of-concept sample. See the author's unreleased evaluation notes.
     """
     if not text:
         return 0.0
@@ -564,7 +564,7 @@ _DOCUMENTARY_INSTRUMENT_LEXICON = (
 # on the real cases it targeted (net_strength moved the right direction),
 # but not far enough to clear mediation.py's near-tie dismissal floor, and
 # it produced no net accuracy gain measured end-to-end. See
-# [[diginyaya_real_judgment_eval]]: the bottleneck is that floor, not this
+# the author's unreleased evaluation notes: the bottleneck is that floor, not this
 # lexicon's coverage.
 
 
@@ -579,7 +579,7 @@ def has_documentary_instrument(text: str) -> bool:
     score_defense_substance: small-claims and debt-recovery cases typically
     rest on exactly one such instrument with a thin evidence *count*, which
     the count-only scoring in analysis.py has no way to reward -- see
-    [[diginyaya_real_judgment_eval]] for why that specifically depresses
+    the author's unreleased evaluation notes for why that specifically depresses
     accuracy in those two categories.
     """
     if not text:

@@ -1,0 +1,47 @@
+# Closed frontier model for Paper 1 through OpenRouter (written 17 Dec 2026, before any call). One paid OpenRouter key (OPENROUTER_API_KEY in backend/.env).
+# Read from OpenRouter's public model endpoints on 17 Dec 2026 (no prompt sent):
+#  - google/gemini-4-carbon:batch: USD 2.00 input / 10.00 output per 1M tokens (reasoning billed as output), served by Google Vertex (global);
+#    the standard google/gemini-4-carbon is USD 4.00 / 20.00 (Google AI Studio and Vertex endpoints).
+#  - Supported request parameters include temperature, max_tokens, response_format, reasoning and reasoning_effort.
+#  - OpenRouter's endpoint listing shows no data policy for Google's endpoints: the author checks OpenRouter's privacy settings page and turns on
+#    no-training / zero-data-retention routing for the account; every request also asks for it (provider.data_collection = deny, provider.zdr = true).
+#  - Google documents that temperature is ignored on Gemini 3.6 Flash and newer; it is sent as 0 to match N1, but has no effect.
+name: openrouter_gemini_4_carbon
+provider: openrouter
+base_url: https://openrouter.ai/api/v1
+model_id: google/gemini-4-carbon   # was google/gemini-4-carbon:batch, which OpenRouter refused on chat/completions (HTTP 404, 17 Dec 2026, USD 0)
+returned_model_prefix: google/gemini-4-carbon   # every answer's returned model must start with this
+key_env: OPENROUTER_API_KEY
+# N1's request settings (research/paper/frontier_check/models.yaml defaults), unchanged except max_tokens (see below):
+temperature: 0
+max_tokens: 8000          # 18 Dec 2026, the author's choice: raised from N1's 2,000 (some cases think for about 4,000 tokens; E-OPENROUTER-CAP-DIAG); a stated departure from N1
+json_mode: true           # response_format {"type": "json_object"}, as N1
+# The only additions to N1's request body:
+reasoning_max_tokens: null  # the 1,024 thinking budget was not enforced on this route (amendment 4 failed); effort medium is sent instead
+reasoning_effort: medium  # not sent while reasoning_max_tokens is set; 17 Dec 2026: low gave 0 reasoning tokens on this route (E-OPENROUTER-REASONING-DIAG); the author ruled out running without thinking; none/minimal/low are refused
+reasoning_exclude: true   # the reasoning text is not returned (it is still billed); the answer is the message content, as in N1
+provider_routing: {only: [google-ai-studio/flex], order: [google-ai-studio/flex], data_collection: deny, zdr: false, allow_fallbacks: false}  # zdr turned off by the author 17 Dec 2026 (no Carbon flex endpoint is zero-retention); no-training filter kept
+service_tier: flex        # Google AI Studio flex tier, USD 2.00 / 10.00 per 1M tokens (same as :batch); lower priority, may queue
+# Limits used by N1's limiter (OpenRouter paid keys; not measured):
+rpm: 60
+rpd: null
+tpm: null
+workers: 4
+# Prices (USD per 1M tokens) for the cost projection and the caps:
+price_in: 2.00
+price_out: 10.00
+# Trial (registration E-OPENROUTER-TRIAL):
+pilot_seed: 11            # N1's 20 development pilot rows
+trial_rows: 20
+trial_conditions: [A]     # 18 Dec 2026: the author chose held-out condition A only, so the medium-effort trial runs A only (was [A, B] at effort low)
+trial_cap_usd: 2.00       # raised 18 Dec 2026 with the 8,000 cap (worst case 20 calls x 8,000 output tokens is about USD 1.7)
+# Held-out stage (registration E-OPENROUTER-HELDOUT, written after the trial):
+heldout_conditions: [A]     # the author's choice, 18 Dec 2026: condition A (with the case-type line)
+# The author's choice, 18 Dec 2026: a fixed random half of the 1,966 held-out rows (simple random sample, seed 20261218, ids only;
+# scripts/openrouter_half.py draw). Every stage refuses if the file's SHA-256 differs from the one recorded here.
+heldout_subset_file: research/paper/openrouter_check/heldout_half_983.txt
+heldout_subset_sha256: 11facc7f4fc65ca8f16b6627c438998ef1e12fd0a5ff69330f39bfb173f268b8
+heldout_cap_usd: 19.00      # the author's total cap for the held-out run (billed cost, OpenRouter usage.cost); refuses to start or continue past it
+heldout_block: 200          # calls per block; after each block the run checks errors and spend before the next
+heldout_first_block_cost_ratio_max: 1.5   # stop after the first block if its cost per call exceeds 1.5 x the trial's
+heldout_first_block_failure_max: 0.05     # stop after the first block if more than 5% of its calls have no strict answer or did not finish

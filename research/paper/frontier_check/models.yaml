@@ -1,0 +1,62 @@
+# Frontier check for Paper 1 (written 9 Dec 2026, before any model call).
+# One entry per candidate. Limits marked "seen" were read from response headers on 9 Dec 2026; "unverified" were not.
+# data_policy_note is for the AUTHOR to fill in from each provider's current terms; it feeds the data-handling paragraph in FREEZE.md.
+defaults:
+  temperature: 0
+  max_tokens: 2000          # same cap as backend/scripts/arms_run.py
+  json_mode: true           # sends response_format={"type":"json_object"}, as backend/app/llm/providers/openai.py does; logged per row
+  pilot_seed: 11
+models:
+  - name: groq_gpt_oss_120b
+    provider: groq
+    base_url: https://api.groq.com/openai/v1
+    model_id: openai/gpt-oss-120b
+    key_env: GROQ_API_KEY
+    rpm: 30                  # unverified
+    rpd: 1000                # seen (x-ratelimit-limit-requests)
+    tpm: 8000                # seen (x-ratelimit-limit-tokens)
+    max_input_tokens: 131072 # unverified
+    is_free: true
+    pilot: true
+    data_policy_note: "NOT YET FILLED (author)"
+  - name: nvidia_nemotron_3_ultra
+    provider: nvidia
+    base_url: https://integrate.api.nvidia.com/v1
+    model_id: nvidia/nemotron-3-ultra-550b-a55b
+    key_env: NVIDIA_API_KEY
+    rpm: 40                  # unverified
+    rpd: null                # no daily cap seen
+    tpm: null
+    max_input_tokens: 1000000 # unverified
+    is_free: true
+    pilot: true
+    data_policy_note: "NOT YET FILLED (author)"
+  - name: nvidia_kimi_k3_1_pro
+    provider: nvidia
+    base_url: https://integrate.api.nvidia.com/v1
+    model_id: moonshotai/kimi-k3.1-pro
+    key_env: NVIDIA_API_KEY
+    rpm: 40                  # unverified
+    rpd: null
+    tpm: null
+    max_input_tokens: 262144 # unverified
+    is_free: true
+    pilot: true
+    data_policy_note: "NOT YET FILLED (author)"
+  # ---- Azure OpenAI (student credit). NOT active: fill the three <...> fields after the resource and deployment exist, then set pilot: true.
+  # base_url = https://<resource-name>.openai.azure.com/openai/deployments/<deployment-name>   (the endpoint is not secret; the key is, and lives only in backend/.env as AZURE_OPENAI_API_KEY)
+  # model_id = the deployment name (Azure calls the deployment, not the model, in the URL); the underlying model name comes back in the response and is stored per row.
+  - name: azure_gpt
+    provider: azure
+    base_url: "https://<resource-name>.openai.azure.com/openai/deployments/<deployment-name>"
+    model_id: "<deployment-name>"
+    key_env: AZURE_OPENAI_API_KEY
+    auth_style: api-key
+    query: {api-version: "2024-10-21"}   # confirm the current version in the Azure portal
+    rpm: null                # fill from the deployment's quota page
+    rpd: null
+    tpm: null
+    max_input_tokens: null
+    is_free: false           # paid from the student credit
+    pilot: false
+    data_policy_note: "NOT YET FILLED (author)"

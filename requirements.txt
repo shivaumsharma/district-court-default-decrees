@@ -1,0 +1,29 @@
+# Versions taken from the machine that ran the analysis (Windows; output of tools/pin_from_my_machine.py, 19 Dec 2026).
+# Python 3.11 or later.
+# Figures and the checks in paper/reproduce.sh need only numpy and matplotlib.
+# Some figure PDFs in paper/generated/figures were written with matplotlib 3.11.2; rebuilding with 3.10.8 gives the same numbers.
+numpy==2.3.4
+scipy==1.17.1
+scikit-learn==1.8.0
+pandas==2.3.3
+pyarrow==23.0.1
+matplotlib==3.10.8
+PyYAML==6.0.3
+requests==2.33.0
+python-dotenv==1.2.2
+pydantic==2.10.4
+SQLAlchemy==2.0.49
+# Supervised baselines and the LoRA fine-tuning.
+# The analysis machine used the CUDA 12.6 build (torch 2.12.0+cu126). On PyPI the plain version is torch==2.12.0;
+# for the CUDA build use: pip install torch==2.12.0 --index-url https://download.pytorch.org/whl/cu126
+torch==2.12.0
+transformers==5.14.1
+huggingface_hub==1.26.0
+# Data download and text extraction (not needed to rebuild anything from this repository)
+boto3==1.43.70
+botocore==1.43.70
+PyMuPDF==1.28.0
+pillow==12.1.1
+pytesseract==0.3.13
+sarvamai==0.1.30
+# spacy (used only by backend/scripts/redact_names.py) was not installed on the analysis machine.

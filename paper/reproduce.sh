@@ -1,53 +1,46 @@
 #!/bin/sh
-# One-command rebuild of the short paper from stored results (CPU only; no model call, no network).
+# Rebuild what can be rebuilt from this repository alone (CPU only; no model call, no network, no case data).
 #
-#   ./reproduce.sh            build the anonymous review PDF (main_short.pdf) and the named PDF (main_short_named.pdf) and run the checks below
-#   ./reproduce.sh --tables   first regenerate the figures and tables of the short paper from the stored result files, then build
+#   sh paper/reproduce.sh          run from the repository root
 #
-# Needs: MiKTeX or TeX Live on PATH (pdflatex, bibtex), Python 3 with the backend requirements, pdftotext (poppler) for the checks.
-# What it does NOT do: it does not re-run any model, re-score H1/H2/S1, or touch the registered test split. The stored result files
-# live in backend/data_cache/ (git-ignored, about 50 GB, not redistributed), so --tables works only on the author's machine.
-# Checks (each prints PASS or FAIL): page count, undefined references, body ends on page 8, anonymity of the review PDF.
+# Needs: Python 3.11 or later with the packages in requirements.txt (matplotlib and numpy are enough for this script).
+#
+# What it does:
+#   1. Rebuilds Figure 2 (paper/generated/figures/nondebt_swap.pdf and .png) from results/PAPER_V3_ANALYSES.md,
+#      results/json/s1_analysis.json and results/json/r20_analysis.json.
+#   2. Rebuilds Figure 1 (main_forest_mix_springer.pdf and .png) from paper/generated/tables/tab_headline_short.tex,
+#      results/json/design_2x2.json and results/json/s1_analysis.json, if that table file is present.
+#   3. Checks that the headline numbers quoted in the paper appear in the stored result reports.
+#
+# What it does NOT do: rebuild the tables or the statistics. Those need the case-level predictions and labels,
+# which are not in this repository; they will come with the separate data package.
 set -e
-cd "$(dirname "$0")"
-ROOT="$(cd ../.. && pwd)"
-PDFLATEX="pdflatex -disable-installer -interaction=nonstopmode"
+cd "$(dirname "$0")/.."
+ROOT="$(pwd)"
+PY="${PYTHON:-python}"   # set PYTHON=python3 if your system calls it that
+fail=0
 
-if [ "$1" = "--tables" ]; then
-  echo "== regenerating tables and figures from stored results"
-  (cd "$ROOT/backend" && python -X utf8 -m scripts.paper_v3_macros \
-     && python -X utf8 -m scripts.paper_v3_tables2 \
-     && python -X utf8 -m scripts.paper_round3_macros \
-     && python -X utf8 -m scripts.paper_v3_figure \
-     && python -X utf8 -m scripts.paper_main_figure)
-  (cd "$ROOT" && python -X utf8 audits/own/g_selection_tables.py && python -X utf8 audits/own/g_figures.py && python -X utf8 audits/own/g_priorwork_figure.py)
+echo "== Figure 2"
+(cd "$ROOT/backend" && "$PY" -X utf8 -m scripts.paper_nondebt_figure) || { echo "FAIL Figure 2"; fail=1; }
+
+echo "== Figure 1"
+if [ -f "$ROOT/paper/generated/tables/tab_headline_short.tex" ]; then
+  (cd "$ROOT/backend" && "$PY" -X utf8 -m scripts.paper_main_figure --springer) || { echo "FAIL Figure 1"; fail=1; }
+else
+  echo "SKIP Figure 1: paper/generated/tables/tab_headline_short.tex is not in this copy"
 fi
 
-echo "== bibliography"
-python clean_bib.py
-
-build() {  # $1 = jobname (main_short or main_short_named)
-  $PDFLATEX "$1.tex" >/dev/null 2>&1 || true
-  bibtex "$1" >/dev/null 2>&1 || true
-  $PDFLATEX "$1.tex" >/dev/null 2>&1 || true
-  $PDFLATEX "$1.tex" >/dev/null 2>&1 || true
+echo "== headline numbers in the stored reports"
+check() {  # $1 = file, $2 = text that must appear, $3 = what it is
+  if grep -q -- "$2" "$1"; then echo "PASS $3"; else echo "FAIL $3 (not found in $1)"; fail=1; fi
 }
-echo "== building main_short.pdf (anonymous) and main_short_named.pdf"
-build main_short
-build main_short_named
+check results/H2_ANALYSIS.md "difference -0.009 (-0.035 to +0.017), one-sided 95% upper +0.013" "pooled H1+H2: prompt minus case type -0.009, upper limit +0.013"
+check results/H1_HELDOUT_APTS.md "difference -0.022 (-0.060 to +0.017)" "H1: prompt minus case type -0.022"
+check results/H2_ANALYSIS.md "difference -0.003 (-0.035 to +0.032)" "H2: prompt minus case type -0.003"
+check results/DOCKET_RESULT.md "94.8% (93.4 to 96.1)" "docket marks 94.8% contested"
+check results/R18_RESULT.md "Z minus case type -0.213 (-0.278 to -0.148" "no case-type line: -0.213"
+check results/H2_ANALYSIS.md "difference +0.159 (+0.068 to +0.266)" "non-debt rows, pooled: +0.159"
+check results/FRONTIER_RESULT.md "A minus baseline -0.129 (-0.196 to -0.059)" "Nemotron 3 Ultra minus case type -0.129"
+[ -f results/OPENROUTER_RESULT.md ] && check results/OPENROUTER_RESULT.md "minus case type -0.019 (-0.099 to +0.054)" "Gemini 4 Carbon minus case type -0.019"
 
-echo "== checks"
-fail=0
-pages=$(pdfinfo main_short.pdf | awk '/^Pages:/{print $2}')
-[ "$pages" -ge 20 ] && echo "PASS pages: $pages" || { echo "FAIL pages: $pages"; fail=1; }
-undef=$(grep -c "undefined" main_short.log || true)
-[ "$undef" = "0" ] && echo "PASS no undefined references" || { echo "FAIL undefined references: $undef"; fail=1; }
-# body must end on page 8: the last words of the Conclusion must be on page 8 or earlier
-endp=$(for p in 7 8 9 10; do pdftotext -f $p -l $p main_short.pdf - 2>/dev/null | tr '
-' ' ' | grep -q "first thing to fix" && echo $p && break; done)
-[ -n "$endp" ] && [ "$endp" -le 8 ] && echo "PASS Conclusion ends on page $endp (limit 8)" || { echo "FAIL Conclusion ends on page ${endp:-?} (limit 8)"; fail=1; }
-anon=$(pdftotext main_short.pdf - | grep -c -i "shivaum\|manipal\|diginyaya\|shivaumsharma" || true)
-[ "$anon" = "0" ] && echo "PASS anonymity: no name, institution, GitHub user or DigiNyaya in main_short.pdf" || { echo "FAIL anonymity: $anon matching lines"; fail=1; }
-python length_check.py acl || fail=1      # length budget (LENGTH_BUDGET.txt): the paper may not grow between iterations
-python -E ../sync_drafts.py   # copy the current PDFs into drafts/ (one file per paper)
 exit $fail
