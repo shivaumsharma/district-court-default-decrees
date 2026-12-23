@@ -56,6 +56,8 @@ Each script can also be run on its own from `backend/`: `python -X utf8 -m scrip
 * Paths such as `data_cache/` point to local data that is not released.
 * Case identifiers and party names that appeared in code comments as examples were replaced with placeholders or made-up names.
 
+Assisted by Claude.
+
 ## Licence
 
 MIT (see `LICENSE`). The licence covers the code and the files in this repository only; it grants no rights to the court judgments, which are not included.
